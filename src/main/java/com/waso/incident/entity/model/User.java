@@ -58,6 +58,6 @@ public class User {
     @JoinColumn(name = "address_id", nullable =false )
     private Address address;
 
-    @OneToMany(mappedBy="reporter")
-    private Set<Incident> incidentReported = new HashSet<>();
+    /*@OneToMany(mappedBy="reporter")
+    private Set<Incident> incidentReported = new HashSet<>()*/;
 }

@@ -1,21 +1,16 @@
 package com.waso.incident.entity.model;
 
-import com.waso.incident.entity.enums.RightType;
 import jakarta.persistence.*;
-import jakarta.validation.constraints.DecimalMax;
 import jakarta.validation.constraints.NotBlank;
-import jakarta.validation.constraints.NotNull;
-import jakarta.validation.constraints.Positive;
+
 import jakarta.validation.constraints.Size;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
 
-import java.math.BigDecimal;
 import java.util.HashSet;
 import java.util.Set;
-import java.math.BigDecimal;
-import java.time.LocalDate;
+
 
 @Entity
 @Getter

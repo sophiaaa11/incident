@@ -2,9 +2,7 @@ package com.waso.incident.entity.model;
 import com.waso.incident.entity.enums.IncidentStatus;
 import com.waso.incident.entity.enums.IncidentCategory;
 import com.waso.incident.entity.enums.IncidentPriority;
-import com.waso.incident.entity.enums.Role;
 import jakarta.persistence.*;
-import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Size;
 import lombok.Getter;
@@ -12,8 +10,6 @@ import lombok.NoArgsConstructor;
 import lombok.Setter;
 
 import java.time.LocalDateTime;
-import java.util.HashSet;
-import java.util.Set;
 
 import org.hibernate.annotations.CreationTimestamp;
 import org.hibernate.annotations.UpdateTimestamp;
@@ -77,7 +73,7 @@ public class Incident {
     private Condominium condominium;
 
     @ManyToOne(fetch = FetchType.LAZY, optional = false)
-    @JoinColumn(name = "reporter_id", nullable = false)
-    private User reporter;
+    @JoinColumn(name = "owner_id", nullable = false)
+    private User owner;
 
 }
